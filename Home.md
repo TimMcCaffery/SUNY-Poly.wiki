@@ -1,3 +1,10 @@
+--------------
+  PlayStore
+--------------
+
+When You make a noticeable update, Send Me a Message and I will upload that for the users for you
+
+-------------
 Welcome to the SUNY-Poly wiki? Maybe? More like an Intro to how things work so far....
 
 So as my opening statement: good luck on future updates to anyone who wants to do so.
